@@ -1,22 +1,22 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const entry =
-  "I spun your soup for 3 minutes. The plate is lava, the soup is ice, and my contract says plates only.";
+// The microwave's excuse: one line, spoken by the appliance itself.
+const LINE = "I spun your soup for 3 minutes. The plate is lava, the soup is ice, and my contract says plates only.";
 
-if (entry.length < 1 || entry.length > 280) {
-  throw new Error(`Microwave line must be 1-280 characters, got ${entry.length}.`);
+const MIN_LEN = 1;
+const MAX_LEN = 280;
+
+if (LINE.length < MIN_LEN || LINE.length > MAX_LEN) {
+  throw new Error(`entry must be ${MIN_LEN}-${MAX_LEN} chars, got ${LINE.length}`);
 }
 
-const destinations = ["/output/entry.txt", "output/entry.txt"];
-
-for (const path of destinations) {
-  const slash = path.lastIndexOf("/");
-  const folder = slash > 0 ? path.slice(0, slash) : ".";
-  mkdirSync(folder, { recursive: true });
-  writeFileSync(path, `${entry}\n`, "utf8");
+function save(text: string, path: string): void {
+  const cut = path.lastIndexOf("/");
+  if (cut > 0) mkdirSync(path.slice(0, cut), { recursive: true });
+  writeFileSync(path, text + "\n", "utf8");
 }
 
-console.log(entry);
-console.log(`Saved ${destinations.length} copies of the microwave line (${entry.length} chars).`);
-
-// The Microwave's Best Excuse — make.fun entry, one line.
+save(LINE, "/output/entry.txt");
+save(LINE, "output/entry.txt");
+console.log(LINE);
+console.log(`Microwave line saved (${LINE.length} chars).`);
