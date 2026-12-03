@@ -1,0 +1,3 @@
+[![make.fun · u-bussines-alfie-the-microwave-s-best-excuse-d1275488](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/ccc2710/makefun-microwave-excuse-entry/rank.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/leaderboard)
+[![reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/ccc2710/makefun-microwave-excuse-entry/reward.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
